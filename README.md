@@ -14,7 +14,7 @@ Currently learning **Java Backend, DSA, and core Computer Science** while buildi
 
 <br>
 
-[LinkedIn](https://www.linkedin.com/in/computerboy/) • [Portfolio](https://meaaryan.netlify.app/) • [Email](mailto:iaaryan37@gmail.com)
+[LinkedIn](www.linkedin.com/in/iaaryan) • [Portfolio](https://meaaryan.netlify.app/) • [Email](mailto:iaaryan37@gmail.com)
 
 ---
 
