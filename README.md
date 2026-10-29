@@ -1,23 +1,11 @@
 <div align="center">
 
-# Hi, I'm Aaryan 👋
+# Aaryan 👋
 
-**BTech CSE Student • I like building things from scratch**
+I’m drawn to the *why* behind the *how*.
 
-I enjoy understanding how software works under the hood and building my own versions of things — from a **C++ database** and a **programming language** to experimental **AI and web projects**.
+A computer science student exploring the boundaries between theory and practice, logic and creativity, ideas and implementation.
 
-Currently learning **Java Backend, DSA, and core Computer Science** while building whatever I find interesting.
-
-<br>
-
-**C++ • Java • JavaScript • Node.js • Python**
-
-<br>
-
-[LinkedIn](https://linkedin.com/in/iaaryan) • [Hugging Face](https://huggingface.co/iaaryan/spaces) • [Portfolio](https://meaaryan.netlify.app/) • [Email](mailto:iaaryan37@gmail.com)
-
----
-
-*I build things to understand how they work.*
+Learning constantly. Building deliberately. Thinking independently.
 
 </div>
